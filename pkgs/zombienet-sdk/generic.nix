@@ -15,16 +15,16 @@
 rustPlatform.buildRustPackage rec {
   inherit pname;
 
-  version = "0.7.3";
+  version = "0.7.4";
 
   src = fetchFromGitHub {
     owner = "paritytech";
     repo = "zombienet-sdk";
     rev = "v${version}";
-    hash = "sha256-8NeuiKE/MH7FeBN89/1QEk+MZM9ytV7UPWUfLvj1mt0=";
+    hash = "sha256-aSkY05M1l/I5pbLUQCfHocFMnvHCJKpniAfCsPh23HM=";
   };
 
-  cargoHash = "sha256-St59rWUOp30eLLw4KW2TjTcZ5JtAZObHvyYHdxCNkrY=";
+  cargoHash = "sha256-T5Sw5CF2TGGdM5QCIAK9EAXk/aRn9WMWbEOufAVLdxI=";
 
   buildAndTestSubdir = target;
 
